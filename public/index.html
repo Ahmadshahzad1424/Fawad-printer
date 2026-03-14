@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+        content="FAWA Printers & Office Stationery - Premium printing and stationery solutions in Peshawar. Cards, flex, packaging, office supplies, and more."
+        name="description" />
+    <meta content="printing press, office stationery, visiting cards, flex printing, packaging, wedding cards, Peshawar"
+        name="keywords" />
+
+    <title>FAWAD Printers & Office Stationery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Nastaliq+Urdu&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <link rel="shortcut icon" href="./src/logo.png" type="image/x-icon">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            /* overflow-x: hidden; */
+        }
+
+        /* Loader covers full screen */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            animation: fadeOut 1s ease-in-out forwards;
+            animation-delay: 3s;
+        }
+
+        .urdu {
+            font-size: 40px;
+            color: #00bcd4;
+            font-family: "Noto Nastaliq Urdu", serif;
+            animation: fadeInUp 2s ease-in-out infinite alternate;
+        }
+
+        .fawa {
+            font-size: 50px;
+            font-weight: bold;
+            color: #0d47a1;
+            margin-top: 10px;
+            animation: scaleUp 1.5s ease-in-out infinite alternate;
+        }
+
+        .tagline {
+            font-size: 16px;
+            color: #555;
+            margin-top: 5px;
+            animation: fadeIn 3s ease-in-out infinite alternate;
+        }
+
+        .pen {
+            width: 120px;
+            height: 3px;
+            background: gray;
+            margin-top: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pen::before {
+            content: "";
+            position: absolute;
+            left: -40px;
+            top: 0;
+            width: 40px;
+            height: 3px;
+            background: #00bcd4;
+            animation: slide 2s linear infinite;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes scaleUp {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.2);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0.4;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slide {
+            from {
+                left: -40px;
+            }
+
+            to {
+                left: 120px;
+            }
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                visibility: hidden;
+            }
+        }
+
+        /* Custom colors */
+        :root {
+            --color-primary: #0b1e4d;
+            --color-secondary: #06b6d4;
+            --color-gray-light: #f9fafb;
+            --color-gray-dark: #374151;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--color-gray-light);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background-color: var(--color-secondary);
+            border-radius: 10px;
+            border: 2px solid var(--color-gray-light);
+        }
+
+
+
+
+
+
+
+
+        /* Floating WhatsApp/Call button with warm colors */
+        .floating-contact {
+            position: fixed;
+            bottom: 2rem;
+            right: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            z-index: 10;
+        }
+
+        .floating-contact a {
+            background: #098BAB;
+            /* #3B82F6, #00BCD4 */
+            /* #06b6d4; */
+            color: #fff7e6;
+            width: 3.5rem;
+            height: 3.5rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 10px #0d47a1 0 0 20px #0d47a1;
+            transition: all 0.3s ease;
+        }
+
+        .floating-contact a:hover {
+            background: #0690b3;
+            box-shadow: 0 0 15px #ffffff, 0 0 30px #098BAB;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 scroll-smooth selection:bg-cyan-600 selection:text-white">
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="urdu">فواد</div>
+        <div class="fawa">FAWAD</div>
+        <div class="tagline">PRINTERS & OFFICE STATIONERY</div>
+        <div class="pen"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-40 shadow-md bg-white border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a aria-label="FAWA Printers Home" class="flex items-center space-x-3" href="#home">
+                    <img alt="FAWA Printers logo" class="h-20 w-20" src="./src/logo.png" />
+                    <span class="text-2xl font-extrabold tracking-tight ml-5" style="color: var(--color-primary);">FAWAD
+                        Printers</span>
+                </a>
+                <div class="hidden md:flex space-x-10 font-semibold text-gray-700">
+                    <a class="relative group px-2 py-1 hover:text-cyan-600 transition" href="#home">Home</a>
+                    <a class="relative group px-2 py-1 hover:text-cyan-600 transition" href="#about">About Us</a>
+                    <a class="relative group px-2 py-1 hover:text-cyan-600 transition" href="#services">Services</a>
+                    <a class="relative group px-2 py-1 hover:text-cyan-600 transition" href="#portfolio">Portfolio</a>
+                    <a class="relative group px-2 py-1 hover:text-cyan-600 transition" href="#contact">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button aria-label="Toggle menu"
+                        class="text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-600"
+                        id="menu-btn">
+                        <i class="fas fa-bars fa-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden md:hidden bg-white border-t border-gray-200" id="mobile-menu">
+            <a class="block px-6 py-4 font-semibold text-gray-700 border-b border-gray-200 hover:bg-cyan-50 hover:text-cyan-600 transition"
+                href="#home">Home</a>
+            <a class="block px-6 py-4 font-semibold text-gray-700 border-b border-gray-200 hover:bg-cyan-50 hover:text-cyan-600 transition"
+                href="#about">About Us</a>
+            <a class="block px-6 py-4 font-semibold text-gray-700 border-b border-gray-200 hover:bg-cyan-50 hover:text-cyan-600 transition"
+                href="#services">Services</a>
+            <a class="block px-6 py-4 font-semibold text-gray-700 border-b border-gray-200 hover:bg-cyan-50 hover:text-cyan-600 transition"
+                href="#portfolio">Portfolio</a>
+            <a class="block px-6 py-4 font-semibold text-gray-700 hover:bg-cyan-50 hover:text-cyan-600 transition"
+                href="#contact">Contact</a>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home"
+        class="relative pt-28 md:pt-36 pb-24 bg-gradient-to-r from-cyan-700 via-cyan-600 to-cyan-500 overflow-hidden z-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight drop-shadow-lg tracking-tight">
+                    Complete Printing & Stationery Solutions
+                </h1>
+                <p class="mt-6 text-lg md:text-xl text-cyan-100 max-w-lg mx-auto md:mx-0 font-medium drop-shadow">
+                    High-quality printing, packaging, and office stationery services in Peshawar – trusted for
+                    reliability and precision.
+                </p>
+                <a class="inline-block mt-10 px-10 py-4 bg-white text-cyan-600 font-bold rounded-full shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1"
+                    href="#quote">
+                    Get a Free Quote
+                </a>
+            </div>
+            <div class="md:w-1/2 relative w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl ring-4 ring-cyan-300">
+                <img alt="High-resolution image showing printing press and stationery products such as visiting cards, brochures, and packaging"
+                    class="w-full h-auto object-cover" height="600" loading="lazy"
+                    src="https://storage.googleapis.com/a1aa/image/57fabbc0-ba12-47cd-5115-6e7ca7f10dfb.jpg"
+                    width="600" />
+            </div>
+        </div>
+        <br><br><br><br><br><br>
+        <svg aria-hidden="true" class="absolute bottom-0 left-0 w-full" fill="none" focusable="false"
+            viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M0,224L48,197.3C96,171,192,117,288,117.3C384,117,480,171,576,197.3C672,224,768,224,864,197.3C960,171,1056,117,1152,117.3C1248,117,1344,171,1392,197.3L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+                fill="#ffffff" fill-opacity="1">
+            </path>
+        </svg>
+    </section>
+
+    <!-- About Us -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 py-24" id="about">
+        <div class="flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2 rounded-3xl overflow-hidden shadow-xl ring-2 ring-cyan-600">
+                <img alt="Modern printing press operating with vibrant color output" class="w-full h-auto object-cover"
+                    height="400" loading="lazy"
+                    src="https://storage.googleapis.com/a1aa/image/1db3ee9e-0083-4d13-9a22-2a0e5d91742f.jpg"
+                    width="600" />
+            </div>
+            <div class="md:w-1/2 space-y-8">
+                <h2 class="text-4xl font-extrabold text-primary" style="color: var(--color-primary);">
+                    About Us
+                </h2>
+                <p class="text-gray-700 text-lg leading-relaxed tracking-wide">
+                    At <strong>FAWAD
+                        Printers & Office Stationery</strong>, we specialize in delivering premium quality
+                    printing and stationery solutions in Peshawar. From visiting cards to brochures, flex, packaging,
+                    and office supplies, our services are designed to meet every business and personal need.
+                </p>
+                <p class="text-gray-700 text-lg leading-relaxed tracking-wide">
+                    With a commitment to reliability, affordability, and professional excellence, FAWA Printers has
+                    become a trusted partner for countless clients across the region.
+                </p>
+                <a class="inline-block mt-4 px-8 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                    href="#services">
+                    Explore Our Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="bg-white py-24" id="services">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-primary text-center mb-16" style="color: var(--color-primary);">
+                Our Services
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- Visiting Cards -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="High-quality printed visiting cards with elegant design and sharp text"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/d5e2ba22-caef-4c8f-4bee-7b0b3bcf86e7.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Visiting Cards
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            Custom-designed visiting cards printed with premium quality materials to make a lasting
+                            impression.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Wedding Cards -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Elegant wedding invitation cards with floral designs and premium paper texture"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/fb36d966-93bc-4b7b-51da-71bd73758789.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Wedding Cards
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            Beautifully crafted wedding cards tailored to your theme and style, printed with exquisite
+                            detail.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Invitation Cards -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Custom invitation cards with modern and classic designs printed on high-quality paper"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/0e0f23c8-6e92-4c31-7ebc-1cc5a648e0d6.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Invitation Cards
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            Personalized invitation cards for all occasions, printed with vibrant colors and sharp
+                            details.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Flex Printing -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Large flex banner printed with bright colors and sharp images displayed outdoors"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/7bc52e81-641d-446c-7afe-739fdcaecf3a.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Flex Printing
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            Durable and vibrant flex printing solutions for banners, posters, and outdoor advertising.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Mobile Boxes -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Custom printed mobile phone packaging boxes with sleek design and brand logo"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/060a0405-e2d1-467e-20a9-ad8f546aa4d6.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Mobile Boxes
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            High-quality mobile phone boxes printed with your branding and designed for protection.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Handfree Boxes -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Custom printed handfree packaging boxes with modern design and brand colors"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/4d5a11da-ce3f-47a1-08cd-49421e2c67a1.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Handfree Boxes
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            Durable and attractive handfree boxes printed with premium inks and materials.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Packaging Boxes -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Various custom packaging boxes with colorful prints and brand logos"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/465468dd-6e48-4eb2-1abc-1fc903e14c8a.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Packaging Boxes
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            Custom packaging boxes printed with vibrant colors and designed to protect your products.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Brochures -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Folded brochures with colorful designs and professional layouts"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/07743de4-b8f7-4674-afaf-5ce911009679.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Brochures
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            Professionally designed and printed brochures to showcase your business and services.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Flyers -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Colorful flyers with promotional offers and eye-catching designs"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/6c34f5fa-6e45-423d-bb38-0638868c9367.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Flyers
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            High-impact flyers printed on quality paper to promote your events and offers.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Banners -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Large printed banners with vibrant colors and clear text for advertising"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/aa1dc4e2-887b-49b7-bcb4-8c1f8dc10742.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Banners
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            Durable banners printed with vivid colors, perfect for indoor and outdoor use.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+                <!-- Posters -->
+                <div
+                    class="group bg-gray-50 rounded-3xl shadow-lg overflow-hidden flex flex-col hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <img alt="Eye-catching posters printed with high resolution images and bold text"
+                        class="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-105"
+                        height="400" loading="lazy"
+                        src="https://storage.googleapis.com/a1aa/image/9d180700-73de-42a8-aaa3-52d7506192c3.jpg"
+                        width="600" />
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-2xl font-bold text-primary mb-4" style="color: var(--color-primary);">
+                            Posters
+                        </h3>
+                        <p class="text-gray-700 flex-grow leading-relaxed">
+                            High-resolution posters printed on premium paper to grab attention and convey your message.
+                        </p>
+                        <a class="mt-8 inline-block self-start px-6 py-3 bg-cyan-600 text-white font-semibold rounded-full shadow-md hover:bg-cyan-700 transition transform hover:scale-105"
+                            href="#quote">
+                            Order Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio / Gallery -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 py-24" id="portfolio">
+        <h2 class="text-4xl font-extrabold text-primary text-center mb-16" style="color: var(--color-primary);">
+            Portfolio
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
+            <img alt="Sample design of visiting cards with modern typography and color scheme"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/00a307b5-5d50-42b7-a406-bc793d1926c2.jpg" width="600" />
+            <img alt="Elegant wedding card design with floral patterns and gold accents"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/75aae4a6-b7c0-4f12-33c0-cb984fbc8ea3.jpg" width="600" />
+            <img alt="Invitation card design featuring minimalist style with pastel colors"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/5884ee74-6f5c-4fd0-5304-25cacdc3b4ca.jpg" width="600" />
+            <img alt="Large flex banner with colorful graphics and bold text for advertising"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/983f3836-002c-445b-bdcb-f6301d8f62cb.jpg" width="600" />
+            <img alt="Mobile phone packaging box design with sleek branding and modern look"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/949957f1-0903-4bcb-cbab-18213c84a51f.jpg" width="600" />
+            <img alt="Folded brochure design with colorful images and professional layout"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/70bd495f-6fbb-49e6-7c4f-cdda4e228b62.jpg" width="600" />
+            <img alt="Promotional flyer design with bright colors and clear call to action"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/cc0b4f88-f23e-45fd-5854-aaf8e4206e9f.jpg" width="600" />
+            <img alt="Advertising banner design with vibrant colors and bold typography"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/b3e1e09e-6333-4696-6283-d92f922973e3.jpg" width="600" />
+            <img alt="Poster design with high-resolution images and eye-catching layout"
+                class="rounded-3xl shadow-lg object-cover w-full h-72 hover:scale-105 transition-transform duration-300"
+                height="400" loading="lazy"
+                src="https://storage.googleapis.com/a1aa/image/ac587d44-f100-4415-4ada-98c5ced85f82.jpg" width="600" />
+        </div>
+    </section>
+    <!-- Why Choose Us -->
+    <section class="bg-gradient-to-r from-cyan-700 via-cyan-600 to-cyan-500 py-24" id="why">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-white">
+            <h2 class="text-4xl font-extrabold text-center mb-16 drop-shadow-lg">
+                Why Choose Us
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-16 text-center">
+                <div class="flex flex-col items-center space-y-5">
+                    <div
+                        class="bg-white bg-opacity-20 rounded-full p-6 shadow-lg flex items-center justify-center text-cyan-600 text-5xl drop-shadow-lg">
+                        <i class="fas fa-shipping-fast">
+                        </i>
+                    </div>
+                    <h3 class="text-2xl font-semibold drop-shadow">
+                        Fast Delivery
+                    </h3>
+                    <p class="max-w-xs mx-auto leading-relaxed drop-shadow">
+                        We ensure quick turnaround times without compromising quality.
+                    </p>
+                </div>
+                <div class="flex flex-col items-center space-y-5">
+                    <div
+                        class="bg-white bg-opacity-20 rounded-full p-6 shadow-lg flex items-center justify-center text-cyan-600 text-5xl drop-shadow-lg">
+                        <i class="fas fa-star">
+                        </i>
+                    </div>
+                    <h3 class="text-2xl font-semibold drop-shadow">
+                        High Quality
+                    </h3>
+                    <p class="max-w-xs mx-auto leading-relaxed drop-shadow">
+                        Premium printing machines like Solna guarantee sharp and vibrant prints.
+                    </p>
+                </div>
+                <div class="flex flex-col items-center space-y-5">
+                    <div
+                        class="bg-white bg-opacity-20 rounded-full p-6 shadow-lg flex items-center justify-center text-cyan-600 text-5xl drop-shadow-lg">
+                        <i class="fas fa-dollar-sign">
+                        </i>
+                    </div>
+                    <h3 class="text-2xl font-semibold drop-shadow">
+                        Affordable Pricing
+                    </h3>
+                    <p class="max-w-xs mx-auto leading-relaxed drop-shadow">
+                        Competitive prices tailored to fit your budget and printing needs.
+                    </p>
+                </div>
+                <div class="flex flex-col items-center space-y-5">
+                    <div
+                        class="bg-white bg-opacity-20 rounded-full p-6 shadow-lg flex items-center justify-center text-cyan-600 text-5xl drop-shadow-lg">
+                        <i class="fas fa-pencil-ruler">
+                        </i>
+                    </div>
+                    <h3 class="text-2xl font-semibold drop-shadow">
+                        Custom Design
+                    </h3>
+                    <p class="max-w-xs mx-auto leading-relaxed drop-shadow">
+                        Personalized printing solutions to match your unique style and requirements.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us -->
+    <div id="quote"></div>
+    <section class="bg-white py-24" id="contact">
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-20">
+            <div>
+                <h2 class="text-4xl font-extrabold text-primary mb-10" style="color: var(--color-primary);">
+                    Contact Us
+                </h2>
+                <div class="space-y-8 text-gray-700 text-lg">
+                    <div class="flex items-center space-x-2">
+                        <div
+                            class="bg-cyan-600 text-white rounded-full p-4 shadow-lg flex items-center justify-center text-3xl">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <p class="leading-relaxed">
+                            <a href="" class="hover:underline text-cyan-600 font-semibold text-lg">Khadam Plaza, 1st
+                                Floor, Mohallah Jangi, Qissa Khwani Bazar, Peshawar</a>
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <div
+                            class="bg-cyan-600 text-white rounded-full p-4 shadow-lg flex items-center justify-center text-3xl">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <p class="leading-relaxed">
+                            <a class="hover:underline text-cyan-600 font-semibold text-lg"
+                                href="tel:+92333-9369403">+92333-9369403</a>
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <div
+                            class="bg-cyan-600 text-white rounded-full p-4 shadow-lg flex items-center justify-center text-3xl">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <a class="hover:underline text-cyan-600 font-semibold text-lg" href="https://wa.me/923339369403"
+                            rel="noopener noreferrer" target="_blank">
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <div
+                            class="bg-cyan-600 text-white rounded-full p-4 shadow-lg flex items-center justify-center text-3xl">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <p class="leading-relaxed"><a href=""
+                                class="hover:underline text-cyan-600 font-semibold">fawaddurrani.43@gmail.com</a>
+                        </p>
+                    </div>
+                    <div class="mt-10 rounded-3xl overflow-hidden shadow-xl ring-2 ring-cyan-600">
+                        <iframe allowfullscreen="" height="300" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps?q=Qissa+Khwani+Bazar+Peshawar&output=embed"
+                            style="border:0;" title="Google Maps location of FAWA Printers" width="100%">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-4xl font-extrabold text-primary mb-10" style="color: var(--color-primary);">
+                    Send Us a Message
+                </h2>
+
+                <form id="contact-form" action="https://api.web3forms.com/submit" method="POST"
+                    class="bg-gray-50 shadow-2xl rounded-3xl p-10 space-y-8" novalidate>
+
+                    <!-- Hidden API Key -->
+                    <input type="hidden" name="access_key" value="9367ac41-27e1-4256-bdb0-b23acf04fa38">
+
+                    <!-- Name -->
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-3" for="contact-name">
+                            Name
+                        </label>
+                        <input
+                            class="w-full border border-gray-300 rounded-xl px-5 py-3 focus:outline-none focus:ring-4 focus:ring-cyan-400 transition"
+                            id="contact-name" name="name" placeholder="Your full name" required type="text" />
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-3" for="contact-email">
+                            Email
+                        </label>
+                        <input
+                            class="w-full border border-gray-300 rounded-xl px-5 py-3 focus:outline-none focus:ring-4 focus:ring-cyan-400 transition"
+                            id="contact-email" name="email" placeholder="fawaddurrani.43@gmail.com" required
+                            type="email" />
+                    </div>
+
+                    <!-- Message -->
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-3" for="contact-message">
+                            Message
+                        </label>
+                        <textarea
+                            class="w-full border border-gray-300 rounded-xl px-5 py-4 focus:outline-none focus:ring-4 focus:ring-cyan-400 transition resize-none"
+                            id="contact-message" name="message" placeholder="Write your message here" required
+                            rows="5"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="text-center">
+                        <button
+                            class="bg-cyan-600 text-white font-bold px-12 py-4 rounded-full shadow-lg hover:bg-cyan-700 transition transform hover:scale-105"
+                            type="submit">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+
+                <!-- ✅ Success / Error Toast -->
+                <div id="toast"
+                    class="hidden fixed bottom-5 right-5 bg-white shadow-2xl rounded-xl border-l-4 border-cyan-600 p-4 text-gray-700 max-w-sm">
+                    <p id="toast-message" class="font-semibold"></p>
+                </div>
+
+                <script>
+                    const form = document.getElementById("contact-form");
+                    const toast = document.getElementById("toast");
+                    const toastMessage = document.getElementById("toast-message");
+
+                    form.addEventListener("submit", async function (e) {
+                        e.preventDefault();
+
+                        const formData = new FormData(form);
+                        const response = await fetch(form.action, {
+                            method: form.method,
+                            body: formData
+                        });
+
+                        if (response.ok) {
+                            toastMessage.textContent = "✅ Message sent successfully! We'll get back to you soon.";
+                            toast.classList.remove("hidden");
+                            toast.classList.add("flex");
+                            form.reset();
+                        } else {
+                            toastMessage.textContent = "❌ Something went wrong. Please try again.";
+                            toast.classList.remove("hidden");
+                            toast.classList.add("flex");
+                        }
+
+                        // Hide toast after 4 seconds
+                        setTimeout(() => {
+                            toast.classList.add("hidden");
+                        }, 4000);
+                    });
+                </script>
+
+                <!-- <div
+                    class="mt-12 flex justify-center space-x-10 text-cyan-600 text-4xl drop-shadow-lg select-none cursor-pointer">
+                    <a aria-label="Facebook" class="hover:text-cyan-700 transition" href="https://facebook.com"
+                        rel="noopener noreferrer" target="_blank">
+                        <i class="fab fa-facebook-square"></i>
+                    </a>
+                    <a aria-label="Instagram" class="hover:text-cyan-700 transition" href="https://instagram.com"
+                        rel="noopener noreferrer" target="_blank">
+                        <i class="fab fa-instagram-square"></i>
+                    </a>
+                    <a aria-label="LinkedIn" class="hover:text-cyan-700 transition" href="https://linkedin.com"
+                        rel="noopener noreferrer" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp and Call Buttons -->
+    <div class="floating-contact">
+        <a aria-label="WhatsApp" href="https://wa.me/923339369403" rel="noopener" target="_blank">
+            <i class="fab fa-whatsapp fa-lg">
+            </i>
+        </a>
+        <a aria-label="Call" a href="tel:+92333-9369403">
+            <i class="fas fa-phone-alt fa-lg">
+            </i>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-10" style="background-color: var(--color-primary);">
+        <div class="max-w-6xl mx-auto px-6 md:px-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+
+                <!-- Logo + Brand -->
+                <div class="flex flex-col items-center md:items-start space-y-3">
+                    <img alt="FAWAD Printers logo" class="h-20 w-20 rounded-full shadow-lg bg-white"
+                        src="./src/logo.png" />
+                    <h2 class="font-extrabold text-xl tracking-wide">FAWAD Printers</h2>
+                    <p class="text-sm text-gray-200">Printers & Office Stationery</p>
+                </div>
+
+                <!-- Navigation -->
+                <div class="flex flex-col items-center space-y-2 font-semibold">
+                    <a class="hover:text-cyan-300 transition" href="#home">Home</a>
+                    <a class="hover:text-cyan-300 transition" href="#about">About Us</a>
+                    <a class="hover:text-cyan-300 transition" href="#services">Services</a>
+                    <a class="hover:text-cyan-300 transition" href="#portfolio">Portfolio</a>
+                    <a class="hover:text-cyan-300 transition" href="#contact">Contact</a>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="flex flex-col items-center md:items-end space-y-2 text-sm">
+                    <p>Email: <a href="mailto:info@fawadprinters.com"
+                            class="hover:text-cyan-300">fawaddurrani.43@gmail.com</a></p>
+                    <p>Phone: <a href="tel:+92333-9369403" class="hover:text-cyan-300">+92333-9369403</a></p>
+                    <p>Address: Khadam Plaza, 1st Floor, Mohallah Jangi, Qissa Khwani Bazar, Peshawar</p>
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-400 mt-8 pt-4 text-center text-sm text-gray-200">
+                © 2024 FAWAD Printers & Office Stationery — All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyB2YrBziBiSZQjYrNmARQ2h1STju2wN2kk",
+            authDomain: "fawad-printer.firebaseapp.com",
+            projectId: "fawad-printer",
+            storageBucket: "fawad-printer.firebasestorage.app",
+            messagingSenderId: "819240063965",
+            appId: "1:819240063965:web:896d9f2f4477d1a61e5c34"
+        };
+
+
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+
+
+
+        // Register plugin
+        gsap.registerPlugin(ScrollTrigger);
+
+
+
+        // about us
+
+        gsap.utils.toArray("#about .space-y-8 > *, #about img").forEach((el, i) => {
+            gsap.from(el, {
+                scrollTrigger: {
+                    trigger: "#about",
+                    start: "top 80%",
+                },
+                opacity: 0,
+                scale: 0.85,
+                duration: 1.2,
+                delay: i * 0.2,
+                ease: "power3.out"
+            });
+        });
+
+
+        // Animate heading
+        gsap.from("#services h2", {
+            scrollTrigger: {
+                trigger: "#services h2",
+                start: "top 80%",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power3.out",
+            scale: 0.9
+        });
+
+        // Animate each card individually
+        gsap.utils.toArray("#services .group").forEach((card, i) => {
+            gsap.from(card, {
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 85%", // animate when card enters viewport
+                },
+                y: 80,
+                opacity: 0,
+                duration: 1,
+                ease: "power3.out"
+            });
+        });
+
+
+        // Animate portfolio heading
+        gsap.from("#portfolio h2", {
+            scrollTrigger: {
+                trigger: "#portfolio h2",
+                start: "top 80%",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power3.out",
+            scale: 0.9
+        });
+
+        // Animate portfolio images
+        gsap.utils.toArray("#portfolio img").forEach((img, i) => {
+            gsap.from(img, {
+                scrollTrigger: {
+                    trigger: img,
+                    start: "top 85%",
+                },
+                y: 80,
+                opacity: 0,
+                scale: 0.9,
+                duration: 1,
+                ease: "power3.out",
+                delay: i * 0.1 // nice staggered effect
+            });
+        });
+
+
+
+        // WHY CHOOSE US
+        gsap.from("#why h2", {
+            scrollTrigger: {
+                trigger: "#why h2",
+                start: "top 80%",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power3.out"
+        });
+
+        gsap.utils.toArray("#why .flex.flex-col").forEach((card, i) => {
+            gsap.from(card, {
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 85%",
+                },
+                y: 80,
+                opacity: 0,
+                duration: 1,
+                ease: "power3.out",
+                delay: i * 0.15 // stagger for smooth effect
+            });
+        });
+
+
+
+
+    </script>
+</body>
+
+</html>
